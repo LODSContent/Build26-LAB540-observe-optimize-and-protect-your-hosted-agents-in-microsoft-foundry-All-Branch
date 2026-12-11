@@ -21,10 +21,6 @@ Your first tab is the **Azure Portal**, where your pre-provisioned resource grou
 
 <br/>
 
->[!Alert] If you do **not** see a resource group starting with **rg-lab540**,
-> raise your hand and ask a proctor for help. This is likely a cold-start
-> problem where provisioning hasn't finished yet.
-
 >[!Knowledge] Everything in your resource group — the Foundry project, model
 > deployment, container registry, and Application Insights — was pre-provisioned
 > for you by the Skillable environment.
