@@ -39,4 +39,3 @@ Take a moment to confirm your lab environment loaded correctly:
 
 <br/>
 
->[!Alert] If you don't see these, raise your hand and ask a proctor for help before continuing.
